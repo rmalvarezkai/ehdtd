@@ -495,12 +495,11 @@ wheels = [
 
 [[package]]
 name = "ehdtd"
-version = "0.2.50"
+version = "0.2.51"
 source = { editable = "." }
 dependencies = [
     { name = "ccxt" },
     { name = "ccxw" },
-    { name = "orjson" },
     { name = "pandas" },
     { name = "psycopg", extra = ["c"] },
     { name = "pymysql" },
@@ -522,7 +521,6 @@ dev = [
 requires-dist = [
     { name = "ccxt", specifier = ">=4.5.51" },
     { name = "ccxw", specifier = ">=0.2.41" },
-    { name = "orjson", specifier = ">=3.11.8" },
     { name = "pandas", specifier = ">=3.0.2" },
     { name = "psycopg", extras = ["c"], specifier = ">=3.3.9" },
     { name = "pymysql", specifier = ">=1.1.2" },
