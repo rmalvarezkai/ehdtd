@@ -1,6 +1,6 @@
 [project]
 name = "ehdtd"
-version = "0.2.49"
+version = "0.2.50"
 description = "Ehdtd - cryptoCurrency Exchange history data to database"
 authors = [
     {name = "Ricardo Marcelo Alvarez",email = "rmalvarezkai@gmail.com"}
@@ -12,7 +12,7 @@ requires-python = ">=3.13,<=3.16"
 
 dependencies = [
     "ccxt>=4.5.51",
-    "ccxw>=0.2.35",
+    "ccxw>=0.2.41",
     "orjson>=3.11.8",
     "pandas>=3.0.2",
     "psycopg[c]>=3.3.9",
