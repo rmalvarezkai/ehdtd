@@ -450,12 +450,11 @@ wheels = [
 
 [[package]]
 name = "ehdtd"
-version = "0.2.46"
+version = "0.2.47"
 source = { editable = "." }
 dependencies = [
     { name = "ccxt" },
     { name = "ccxw" },
-    { name = "coincurve" },
     { name = "orjson" },
     { name = "pandas" },
     { name = "psycopg", extra = ["c"] },
@@ -478,7 +477,6 @@ dev = [
 requires-dist = [
     { name = "ccxt", specifier = ">=4.5.51" },
     { name = "ccxw", specifier = ">=0.2.35" },
-    { name = "coincurve", specifier = ">=21.0.0" },
     { name = "orjson", specifier = ">=3.11.8" },
     { name = "pandas", specifier = ">=3.0.2" },
     { name = "psycopg", extras = ["c"], specifier = ">=3.3.9" },
