@@ -1,6 +1,6 @@
 [project]
 name = "ehdtd"
-version = "0.2.48"
+version = "0.2.49"
 description = "Ehdtd - cryptoCurrency Exchange history data to database"
 authors = [
     {name = "Ricardo Marcelo Alvarez",email = "rmalvarezkai@gmail.com"}
@@ -8,7 +8,7 @@ authors = [
 readme = "README.md"
 license = "MIT"
 homepage = "https://github.com/rmalvarezkai/ehdtd"
-requires-python = ">=3.13,<=3.14"
+requires-python = ">=3.13,<=3.16"
 
 dependencies = [
     "ccxt>=4.5.51",
