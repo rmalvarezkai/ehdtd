@@ -1,6 +1,6 @@
 [project]
 name = "ehdtd"
-version = "0.2.46"
+version = "0.2.47"
 description = "Ehdtd - cryptoCurrency Exchange history data to database"
 authors = [
     {name = "Ricardo Marcelo Alvarez",email = "rmalvarezkai@gmail.com"}
@@ -16,7 +16,7 @@ dependencies = [
     "coincurve>=21.0.0",
     "orjson>=3.11.8",
     "pandas>=3.0.2",
-    "psycopg[binary]>=3.3.6",
+    "psycopg[c]>=3.3.9",
     "pymysql>=1.1.2",
     "schedule>=1.2.2",
     "sqlalchemy>=2.0.49",
